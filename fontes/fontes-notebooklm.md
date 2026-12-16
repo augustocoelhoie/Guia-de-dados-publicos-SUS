@@ -51,7 +51,7 @@ Rode `python scripts/baixar_documentacao.py` — ele percorre o FTP e salva tudo
 | 🟢 | Portaria GM/MS nº 1.434/2020 | Institui o Conecte SUS e a RNDS (arts. 254-A a 254-C da PRC nº 1/2017) | URL | https://bvsms.saude.gov.br/bvs/saudelegis/gm/2020/prt1434_29_05_2020.html |
 | 🟢 | Página oficial da RNDS (Ministério da Saúde) | Estrutura, FHIR, terminologias | URL | https://www.gov.br/saude/pt-br/composicao/seidigi/rnds |
 | 🟡 | Estrutura do projeto RNDS | Modelos de informação, CID-10, LOINC, SIGTAP | URL | https://www.gov.br/saude/pt-br/composicao/seidigi/rnds/estrutura-do-projeto |
-| 🟡 | Guia de Integração da RNDS | Como sistemas se conectam (FHIR) | URL | https://rnds-guia.prod.saude.gov.br/ |
+| 🟡 | Guia de Integração da RNDS | Como sistemas se conectam (FHIR) | URL | https://rnds-guia.saude.gov.br/ |
 | ⚪ | Portaria GM/MS nº 3.232/2024 | Programa SUS Digital | URL | https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3232_04_03_2024.html |
 | ⚪ | Repositório de Terminologias em Saúde | Vocabulários controlados | URL | https://rts.saude.gov.br |
 
